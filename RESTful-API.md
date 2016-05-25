@@ -4,10 +4,11 @@ Each resource in the database has a unique locator URI, in the following format:
   
 `http://ceip.ucr.ac.cr/{lugares}/{provincia}/{numero}`
 
-![URIs](http://imgur.com/CGU0eoc)
-
-If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.
 ![RESTful URIs](http://i.imgur.com/CGU0eoc.png)
+  
+  
+If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.  
+
 ## Supported methods
 * POST: create
 * GET: obtain info
