@@ -6,7 +6,8 @@ Each resource in the database has a unique locator URI, in the following format:
 
 ![RESTful URIs](http://i.imgur.com/CGU0eoc.png)
   
-  
+ To distinguish  a "provincia" from a "lugar" we must add at the beggining  of the "provincia" this character: **~**.  
+
 If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.  
 
 ## Supported methods
