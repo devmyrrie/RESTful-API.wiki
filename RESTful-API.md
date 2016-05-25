@@ -12,8 +12,8 @@ For example: `/~San-Jose/Amys-Coffe`
 If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.  
 
 ## Supported methods
-* POST: create
-* GET: obtain info
+* [POST](https://github.com/devmyrrie/RESTful-API/wiki/Request-Examples): create
+* [GET](https://github.com/devmyrrie/RESTful-API/wiki/Request-Examples):  obtain
 
 ## Content negotiation
 All services support the standard HTTP/1.1 content negotiation method.
