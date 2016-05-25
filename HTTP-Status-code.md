@@ -1,6 +1,6 @@
 Client applications should use the HTTP status code to detect the result of an operation. 
 
-Possible reasons for various HTTP status codes are as follows:
+ProhDis RESTful API  uses at least the following HTTP status codes:
 
 
 HTTP Status Code  | Cause 
