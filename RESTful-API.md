@@ -1,4 +1,3 @@
-# Introduction
 
 ## RESTful URI format
 Each resource in the database has a unique locator URI, in the following format:  
@@ -8,7 +7,7 @@ Each resource in the database has a unique locator URI, in the following format:
 ![URIs](http://imgur.com/CGU0eoc)
 
 If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.
-![RESTful URIs](http://imgur.com/CGU0eoc)
+![RESTful URIs](http://i.imgur.com/CGU0eoc.png)
 ## Supported methods
 * POST: create
 * GET: obtain info
