@@ -5,6 +5,8 @@ Each resource in the database has a unique locator URI, in the following format:
   
 `http://ceip.ucr.ac.cr/{lugares}/{provincia}/{numero}`
 
+![URIs](https://cacoo.com/diagrams/8ZFRBwPFPDsWxtEU-5A1AF.png?t=1464155381377)
+
 If something goes wrong, or any parameter is missing, a 400 Bad Request HTTP error code is returned.
 
 ## Supported methods
