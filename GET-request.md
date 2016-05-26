@@ -11,7 +11,10 @@ When  the Send button is hit, the request is sent and we get the response header
 ###### Response headers:
 ![Response headers](http://i.imgur.com/X7uwGpi.png)  
 ###### Response body:
-![Requested data](http://i.imgur.com/QMNyYda.png)
+![Requested data](http://i.imgur.com/QMNyYda.png)  
+
+***
+
 ### GET all places in a province  
 To get all places in a specific province we must use the following URI  
 
