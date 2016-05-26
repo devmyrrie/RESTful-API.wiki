@@ -1,31 +1,8 @@
-# POST
-  
-  asdf  
-     
- ssdf  
-sdffsd  
-sfdfsd  
-sdfsdf  
-sdfsdf  
-sdfsfd  
-sdf  
-sdf  
-sdf  
-sdf  
-sdf  
-sdf  
-sdfsdf  
-sdfsdf  
-sdfsdfsdf  
-sdfsdf  
-sdfsdfsdf  
-sdfsdfsdf  
-sdfsdfsdf  
+# POST Request example
+Let's use the chrome app Postman to make HTTP requests and show how our API works.
+    
 
-
-  
-
-# GET
+# GET Request Example
 
 
 
