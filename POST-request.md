@@ -12,5 +12,5 @@ It's important to notice the headers sent along the POST request:
 If we hit the sent button, a new entry is created.  
 The response headers are the following:   
 ![Response header](http://i.imgur.com/lnrSCpZ.png)   
-There we notice the Location header which indicates the URL in which the resource is located.  
+There we notice the `Location `header which indicates the URL in which the resource is located.  
 The status code is 201 Created.
