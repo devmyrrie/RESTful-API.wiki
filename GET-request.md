@@ -37,5 +37,31 @@ When the Send button is hit, the request is sent and we get the response headers
 Knowing the {id} of a place, we can get it using the following URI:  
 `/lugares/{id}`    
 
-Remember that when we [POST](https://github.com/devmyrrie/RESTful-API/wiki/POST-request) a place, we get the location of that created resource in the `Location` header, which includes the `{id}` at the end of the URL.
+Remember that when we [POST](https://github.com/devmyrrie/RESTful-API/wiki/POST-request) a place, we get the location of that created resource in the `Location` header, which includes the `{id}` at the end of the URL.  
+  
+![GET a place using the id](http://i.imgur.com/1tl8sgA.png)  
+  
+When the Send button is hit, the request is sent and we get the response headers along the requested data:
 
+###### Response headers:
+![Response headers](http://i.imgur.com/X7uwGpi.png)    
+###### Response body:
+![Requested data](http://i.imgur.com/cfgOfsE.png)
+  
+
+***
+
+### Get a specific place, in a specific province  
+Knowing the `{id}` of a place and also the `{province} `regarding a specific place, we can get it using the following URI:   
+  `/lugares/{province}/{id}`   
+  
+![GET a place using the id and the province](http://i.imgur.com/pTEH9Q0.png)  
+
+
+When the Send button is hit, the request is sent and we get the response headers along the requested data:
+
+###### Response headers:
+![Response headers](http://i.imgur.com/X7uwGpi.png)    
+###### Response body:
+![Requested data](http://i.imgur.com/LulR8Ct.png)
+  
