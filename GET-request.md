@@ -1,4 +1,4 @@
-# Using POSTMAN 
+##  Using POSTMAN 
 Let's use the chrome app Postman to make a GET request and show how our API works. More about [POSTMAN](https://github.com/postmanlabs/postman-app-support).
 ### GET
 * #####  All Places  
