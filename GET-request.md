@@ -9,7 +9,7 @@ Let's use the chrome app Postman to make a POST and a GET request and show how o
       * Content-type: application/json
       * Accept: application/json  
         
-    When you hit the Send button the request is sent and we get the response headers along the requested data:  
+    When  the Send button is hit, the request is sent and we get the response headers along the requested data:  
     ###### Response headers:
     ![Response headers](http://i.imgur.com/X7uwGpi.png)  
     ###### Response body:
