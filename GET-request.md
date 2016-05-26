@@ -1,5 +1,8 @@
 ##  Using POSTMAN 
 Let's use the chrome app Postman to make a GET request and show how our API works. More about [POSTMAN](https://github.com/postmanlabs/postman-app-support).
+
+***
+
 ### GET all places  
 To get all places, the URI is `lugares/` as shown below in the red square. We use `localhost `instead of the IP since this API is still under development.
 ![GET request](http://i.imgur.com/FZ8UpF0.png)
