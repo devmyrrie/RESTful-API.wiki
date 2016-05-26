@@ -1,1 +1,2 @@
-# About ProhDis RESTful API
+# About ProhDis RESTful API  
+![ProhDis](http://i.imgur.com/o7ZjmKT.png)
