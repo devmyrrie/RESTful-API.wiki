@@ -12,4 +12,14 @@ When  the Send button is hit, the request is sent and we get the response header
 ![Response headers](http://i.imgur.com/X7uwGpi.png)  
 ###### Response body:
 ![Requested data](http://i.imgur.com/QMNyYda.png)
-### GET all places in a province
+### GET all places in a province  
+To get all places in a specific province we must use the following URI  
+
+`/lugares/~{province}`
+![GET provinces URI](http://i.imgur.com/6VSGckz.png)  
+  
+When the Send button is hit, the request is sent and we get the response headers along the requested data:  
+###### Response headers:
+![Response headers](http://i.imgur.com/X7uwGpi.png)    
+###### Response body:
+![Requested data](http://i.imgur.com/lS0nOp5.png)
