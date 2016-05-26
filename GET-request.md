@@ -15,11 +15,20 @@ When  the Send button is hit, the request is sent and we get the response header
 ### GET all places in a province  
 To get all places in a specific province we must use the following URI  
 
-`/lugares/~{province}`
+`/lugares/~{province}`  
+
 ![GET provinces URI](http://i.imgur.com/6VSGckz.png)  
   
 When the Send button is hit, the request is sent and we get the response headers along the requested data:  
 ###### Response headers:
 ![Response headers](http://i.imgur.com/X7uwGpi.png)    
 ###### Response body:
-![Requested data](http://i.imgur.com/lS0nOp5.png)
+![Requested data](http://i.imgur.com/lS0nOp5.png)  
+   
+***
+
+### GET a specific place  
+Knowing the {id} of a place, we can get it using the following URI:  
+`/lugares/{id}`  
+Remember that when we `POST` a place, we get the location of that created resource in the `Location` header which includes the `{id}` at the end of the URL.
+
