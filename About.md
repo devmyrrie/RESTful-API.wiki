@@ -1,2 +1,2 @@
 # About ProhDis RESTful API  
-![ProhDis](http://i.imgur.com/o7ZjmKT.png?1)
+<img style="float: center;" src="http://i.imgur.com/o7ZjmKT.png?1">
