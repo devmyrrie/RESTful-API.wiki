@@ -1,5 +1,5 @@
 ##  Using POSTMAN 
-Let's use the chrome app Postman to make a GET request and show how our API works. More about [POSTMAN](https://github.com/postmanlabs/postman-app-support).
+Let's use the chrome app Postman to make a GET request and show how our API works. More about [POSTMAN](https://github.com/postmanlabs/postman-app-support). We get the status code of  `201 OK` for the following requests.
 
 ***
 
