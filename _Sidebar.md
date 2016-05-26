@@ -1,7 +1,7 @@
 * [Home](https://github.com/devmyrrie/RESTful-API/wiki)
 * [RESTful API](https://github.com/devmyrrie/RESTful-API/wiki/RESTful-API)
 * [JSON format](https://github.com/devmyrrie/RESTful-API/wiki/JSON-format)
-* [POST Requests](https://github.com/devmyrrie/RESTful-API/wiki/POST-request)
+* [POST Requests](https://github.com/devmyrrie/RESTful-API/wiki/POST-Request)
 * [GET Requests](https://github.com/devmyrrie/RESTful-API/wiki/GET-Request)
 * [HTTP Status Codes](https://github.com/devmyrrie/RESTful-API/wiki/HTTP-Status-Codes)
 * [About](https://github.com/devmyrrie/RESTful-API/wiki/About)
