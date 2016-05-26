@@ -1,5 +1,5 @@
-# Request Examples
-Let's use the chrome app Postman to make a POST and a GET request and show how our API works.
+# Using POSTMAN 
+Let's use the chrome app Postman to make a GET request and show how our API works. More about [POSTMAN](https://github.com/postmanlabs/postman-app-support).
 ### GET
 * #####  All Places  
       To get all places, the URI is `lugares/` as shown below in the red square. We use `localhost `instead of the IP since this API is still under development.
